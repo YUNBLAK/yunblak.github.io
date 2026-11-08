@@ -133,6 +133,7 @@
     /* ---- Home: section headings ---- */
     "edu.h": "학력",
     "news.h": "최근 소식",
+    "news.date.nov26": "2026년 11월",
     "news.date.sep26": "2026년 9월",
     "news.date.aug26": "2026년 8월",
     "news.date.jul26": "2026년 7월",
@@ -147,6 +148,7 @@
     "news.date.nov24": "2024년 11월",
     "news.date.sep24": "2024년 9월",
     "news.date.mar24": "2024년 3월",
+    "news.item.qualcomm26": "<span class=\"news-label\">Qualcomm Innovation Fellowship</span> 저희 팀이 제출한 효율적 머신러닝에 관한 연구 초록이 심사를 통과해 다음 단계에 진출하게 되었습니다!",
     "news.item.heterofold": "<span class=\"news-label\">새 논문</span> Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs <a class=\"news-action\" href=\"https://arxiv.org/abs/2609.32259\" target=\"_blank\" rel=\"noopener noreferrer\">논문</a>",
     "news.item.output_aware": "<span class=\"news-label\">새 논문</span> Output-Aware Rotation for INT2 KV-Cache Quantization <a class=\"news-action\" href=\"https://arxiv.org/abs/2608.02691\" target=\"_blank\" rel=\"noopener noreferrer\">논문</a> <a class=\"news-github\" href=\"https://github.com/daniel-eai/Output-Aware-INT2-KV-Cache-Quantization\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub 저장소 열기\" title=\"GitHub 저장소\"><i class=\"fa-brands fa-github\" aria-hidden=\"true\"></i></a>",
     "news.item.samsung": "<span class=\"news-label\">삼성전자</span> 본사에서 강사로 멀티에이전트 시스템과 루프 엔지니어링 여름 강의를 진행합니다.",

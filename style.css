@@ -3865,6 +3865,12 @@ section h2,
   color: #2f6f9f;
 }
 
+.selected-pub-oral {
+  color: #c62828;
+  font-size: 0.98rem;
+  white-space: nowrap;
+}
+
 .selected-pub-authors {
   margin: 5px 0 0;
   color: #69737c;
@@ -3898,6 +3904,10 @@ section h2,
 [data-theme="dark"] .selected-pub-note,
 [data-theme="dark"] .selected-pub-authors {
   color: #a8b7c4;
+}
+
+[data-theme="dark"] .selected-pub-oral {
+  color: #ff7b72;
 }
 
 @media (max-width: 640px) {
